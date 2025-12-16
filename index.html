@@ -1,0 +1,895 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Home-Pure Gold & Silver Jeweller</title>
+        <link rel="stylesheet" href="./css/style.css">
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+            crossorigin="anonymous">
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+            rel="stylesheet">
+
+    </head>
+    <body>
+
+        <!-- Top Banner -->
+        <div class="top-banner">
+            <div class="container-fluid px-4">
+                <div class="banner-text">Step into Sparkle — Pure Gold & Silver
+                    Await</div>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i
+                            class="bi bi-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i
+                            class="bi bi-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Header -->
+        <header class="main-header">
+            <div class="container-fluid px-4">
+                <div class="header-content">
+                    <!-- Search Box -->
+                    <div class="search-box">
+                        <input type="text" placeholder="Search for Earrings..">
+                        <button type="submit" aria-label="Search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+
+                    <!-- Logo -->
+                    <div class="logo">
+                        <a href="#" class="logo-text">
+                            <i class="bi bi-gem logo-icon"></i>
+                            KILANGI
+                        </a>
+                    </div>
+
+                    <!-- Header Icons -->
+                    <div class="header-icons">
+                        <a href="#" aria-label="Wishlist"><i
+                                class="bi bi-heart"></i></a>
+                        <a href="#" aria-label="Account"><i
+                                class="bi bi-person"></i></a>
+                        <a href="#" aria-label="Cart"><i
+                                class="bi bi-bag"></i></a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Menu -->
+        <nav class="nav-menu">
+            <div class="container-fluid px-4">
+                <ul>
+                    <li><a href="#all-jewellery">All Jewellery</a></li>
+                    <li><a href="#gold">Gold</a></li>
+                    <li><a href="#silver">Silver</a></li>
+                    <li><a href="#gifting">Gifting</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container-fluid p-0">
+                <div class="row g-0 hero-row">
+                    <!-- Left Side - Text Content -->
+                    <div class="col-lg-6 hero-left">
+                        <div
+                            class="hero-content text-center text-lg-start px-4 px-lg-5">
+                            <h1>
+                                Because You Deserve to<br>
+                                Feel Timeless
+                            </h1>
+                            <p>
+                                Each piece is thoughtfully designed to celebrate
+                                your individuality — blending modern elegance
+                                with lasting craftsmanship.
+                            </p>
+                            <a href="#" class="hero-btn">
+                                Explore the Elegance
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Side - Image -->
+                    <div class="col-lg-6 hero-right">
+                        <img src="./imgs/09.jpg"
+                            alt="Elegant jewelry bracelet on hand">
+                        <div class="jewelry-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <script>
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+               
+    </script>
+
+        <!-- Bestseller Section -->
+        <section class="bestseller-section">
+            <div class="container py-5">
+                <!-- Features Bar -->
+                <div class="features-bar">
+                    <div class="feature-item">
+                        <i class="bi bi-shield-check"></i>
+                        <span>Anti - Fade Polish</span>
+                    </div>
+                    <div class="feature-divider">
+                        <i class="bi bi-gem"></i>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-clock-history"></i>
+                        <span>Timeless Design</span>
+                    </div>
+                    <div class="feature-divider">
+                        <i class="bi bi-gem"></i>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-feather"></i>
+                        <span>Lightweight Comfort</span>
+                    </div>
+                    <div class="feature-divider">
+                        <i class="bi bi-gem"></i>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-palette"></i>
+                        <span>Modern Minimal</span>
+                    </div>
+                </div>
+
+                <!-- Section Title -->
+                <div class="bestseller-title">
+                    <h2>Explore Our <span class="italic-text">Timeless
+                            Bestseller</span></h2>
+                </div>
+
+                <!-- Category Tabs -->
+                <div class="category-tabs">
+                    <button class="category-btn active"
+                        data-category="rings">Rings</button>
+                    <button class="category-btn"
+                        data-category="earrings">Earrings</button>
+                    <button class="category-btn"
+                        data-category="pendants">Pendants</button>
+                    <button class="category-btn"
+                        data-category="bracelets">Bracelets</button>
+                    <button class="category-btn"
+                        data-category="bangles">Bangles</button>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="products-grid">
+                    <div class="row g-4">
+                        <!-- Product 1 -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="./imgs/11.jpg"
+                                        alt="Twisted Petal Gold Bracelet">
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-name">TWISTED PETAL GOLD
+                                        BRACELET</h3>
+                                    <div class="product-price">
+                                        <span
+                                            class="current-price">₹79904</span>
+                                        <span
+                                            class="original-price">₹99904</span>
+                                    </div>
+                                    <div class="product-colors">
+                                        <button class="color-option active"
+                                            style="background: linear-gradient(135deg, #ffd700, #d4af37);"
+                                            aria-label="Gold"></button>
+                                        <button class="color-option"
+                                            style="background: linear-gradient(135deg, #e8e8e8, #c0c0c0);"
+                                            aria-label="Silver"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="./imgs/12.jpg"
+                                        alt="Twisted Petal Gold Bracelet">
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-name">TWISTED PETAL GOLD
+                                        BRACELET</h3>
+                                    <div class="product-price">
+                                        <span
+                                            class="current-price">₹79904</span>
+                                        <span
+                                            class="original-price">₹99904</span>
+                                    </div>
+                                    <div class="product-colors">
+                                        <button class="color-option active"
+                                            style="background: linear-gradient(135deg, #ffd700, #d4af37);"
+                                            aria-label="Gold"></button>
+                                        <button class="color-option"
+                                            style="background: linear-gradient(135deg, #e8e8e8, #c0c0c0);"
+                                            aria-label="Silver"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 3 -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="./imgs/card.png"
+                                        alt="Twisted Petal Gold Bracelet">
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-name">TWISTED PETAL GOLD
+                                        BRACELET</h3>
+                                    <div class="product-price">
+                                        <span
+                                            class="current-price">₹79904</span>
+                                        <span
+                                            class="original-price">₹99904</span>
+                                    </div>
+                                    <div class="product-colors">
+                                        <button class="color-option active"
+                                            style="background: linear-gradient(135deg, #ffd700, #d4af37);"
+                                            aria-label="Gold"></button>
+                                        <button class="color-option"
+                                            style="background: linear-gradient(135deg, #e8e8e8, #c0c0c0);"
+                                            aria-label="Silver"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Shop Button -->
+                <div class="shop-button-container">
+                    <a href="#" class="shop-bestsellers-btn">
+                        Shop Bestsellers
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="recently-viewed-section">
+  <div class="main-containers">
+    <h2 class="section-titles">Recently Viewed</h2>
+
+    <div class="products-row">
+      <div class="product-cards">
+        <div class="product-images-container">
+          <img src="./imgs/001.png" class="product-images" />
+        </div>
+        <div class="product-infos">
+          <div class="product-titles">Product One</div>
+          <div class="product-prices">
+            ₹999 <span class="product-price-olds">₹1299</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-cards">
+        <div class="product-images-container">
+          <img src="./imgs/002.png" class="product-images" />
+        </div>
+        <div class="product-infos">
+          <div class="product-titles">Product Two</div>
+          <div class="product-prices">
+            ₹899 <span class="product-price-olds">₹1199</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-cards">
+        <div class="product-images-container">
+          <img src="./imgs/003.png" class="product-images" />
+        </div>
+        <div class="product-infos">
+          <div class="product-titles">Product Three</div>
+          <div class="product-prices">
+            ₹1099 <span class="product-price-olds">₹1499</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-cards">
+        <div class="product-images-container">
+          <img src="./imgs/004.png" class="product-images" />
+        </div>
+        <div class="product-infos">
+          <div class="product-titles">Product Four</div>
+          <div class="product-prices">
+            ₹799 <span class="product-price-olds">₹999</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+        <section class="gift-section container">
+            <!-- Heading -->
+            <div class="gift-heading">
+                <h2>
+                    Make It <em>Extra Special</em> with Personalised Gift Notes
+                </h2>
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+                <!-- Left big image -->
+                <div class="col-lg-6 gift-left">
+                    <img src="./imgs/07.jpg" alt="Necklace"
+                        class="gift-card-imgs">
+                </div>
+
+                <!-- Right 4 cards -->
+                <div class="col-lg-6 gift-right">
+                    <div class="row g-4">
+                        <div class="col-6">
+                            <div class="price-card">
+                                <img src="./imgs/03.jpg" alt="Under 10000"
+                                    class="gift-card-img">
+                                <button class="price-btn mt-2">Shop Under
+                                    ₹10000</button>
+                            </div>
+                        </div>
+
+                        <div class="col-6">
+                            <div class="price-card">
+                                <img src="./imgs/03.jpg" alt="Under 20000"
+                                    class="gift-card-img">
+                                <button class="price-btn mt-2">Shop Under
+                                    ₹20000</button>
+                            </div>
+                        </div>
+
+                        <div class="col-6">
+                            <div class="price-card">
+                                <img src="./imgs/04.jpg" alt="Under 30000"
+                                    class="gift-card-img">
+                                <button class="price-btn mt-2">Shop Under
+                                    ₹30000</button>
+                            </div>
+                        </div>
+
+                        <div class="col-6">
+                            <div class="price-card">
+                                <img src="./imgs/04.jpg" alt="E-Gift Cards"
+                                    class="gift-card-img">
+                                <button class="price-btn mt-2">E-Gift
+                                    Cards</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="container-fluid p-0 ux-hero-wrap">
+            <div class="row g-1">
+                <!-- LEFT -->
+                <div class="col-md-6">
+                    <div class="ux-hero-box">
+                        <img src="./imgs/002.png" class="ux-hero-img"
+                            alt="Winter Love Jewelry">
+                        <div class="ux-hero-overlay"></div>
+
+                        <div class="ux-hero-content">
+                            <h1 class="ux-hero-title">Winter <em>Love</em>
+                                Has<br>Arrived..</h1>
+                            <a href="#" class="ux-hero-btn">Explore New Arrivals
+                                →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT -->
+                <div class="col-md-6">
+                    <div class="ux-hero-box">
+                        <img src="./imgs/001.png" class="ux-hero-img"
+                            alt="Lab Grown Jewelry">
+                        <div class="ux-hero-overlay"></div>
+
+                        <div class="ux-hero-content">
+                            <h1 class="ux-hero-title">Introducing <em>Lab
+                                    Grown</em><br>Silver and Gold</h1>
+                            <a href="#" class="ux-hero-btn">Shop Gold and Silver
+                                →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="jc-main-wrapper">
+                <div class="jc-collection-header text-center">
+                    <h1 class="jc-main-title">
+                        Explore Our <span
+                            class="jc-title-italic">Collection</span>
+                    </h1>
+                </div>
+                <div class="jc-collection-container">
+                    <div class="jc-items-wrapper">
+                        <!-- Rings -->
+                        <div class="jc-collection-item">
+                            <div class="jc-image-wrapper">
+                                <img
+                                    src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&h=500&fit=crop"
+                                    class="jc-collection-img">
+                            </div>
+                            <div class="jc-category-label">
+                                <h3 class="jc-category-title">Rings</h3>
+                            </div>
+                        </div>
+
+                        <!-- Earrings -->
+                        <div class="jc-collection-item">
+                            <div class="jc-image-wrapper">
+                                <img
+                                    src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400&h=500&fit=crop"
+                                    class="jc-collection-img">
+                            </div>
+                            <div class="jc-category-label">
+                                <h3 class="jc-category-title">Earrings</h3>
+                            </div>
+                        </div>
+
+                        <!-- Pendants -->
+                        <div class="jc-collection-item">
+                            <div class="jc-image-wrapper">
+                                <img
+                                    src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=400&h=500&fit=crop"
+                                    class="jc-collection-img">
+                            </div>
+                            <div class="jc-category-label">
+                                <h3 class="jc-category-title">Pendants</h3>
+                            </div>
+                        </div>
+
+                        <!-- Bracelets -->
+                        <div class="jc-collection-item">
+                            <div class="jc-image-wrapper">
+                                <img
+                                    src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&h=500&fit=crop"
+                                    class="jc-collection-img">
+                            </div>
+                            <div class="jc-category-label">
+                                <h3 class="jc-category-title">Bracelets</h3>
+                            </div>
+                        </div>
+
+                        <!-- Necklace -->
+                        <div class="jc-collection-item">
+                            <div class="jc-image-wrapper">
+                                <img
+                                    src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=400&h=500&fit=crop"
+                                    class="jc-collection-img">
+                            </div>
+                            <div class="jc-category-label">
+                                <h3 class="jc-category-title">Necklace</h3>
+                            </div>
+                        </div>
+
+                        <!-- Bangles -->
+                        <div class="jc-collection-item">
+                            <div class="jc-image-wrapper">
+                                <img
+                                    src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&h=500&fit=crop"
+                                    class="jc-collection-img">
+                            </div>
+                            <div class="jc-category-label">
+                                <h3 class="jc-category-title">Bangles</h3>
+                            </div>
+                        </div>
+
+                        <!-- Accessories -->
+                        <div class="jc-collection-item">
+                            <div class="jc-image-wrapper">
+                                <img
+                                    src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&h=500&fit=crop"
+                                    class="jc-collection-img">
+                            </div>
+                            <div class="jc-category-label">
+                                <h3 class="jc-category-title">Accessories</h3>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        
+        <section class="ux-gift-section">
+            <div class="container">
+
+                <h2 class="ux-gift-heading">Gifts That <em>Celebrate</em> Every
+                    Moment</h2>
+                <p class="ux-gift-subtitle">
+                    Varius velit platea quis pellentesque mi et imperdiet. dolor
+                    sit amet consectetur.
+                </p>
+
+                <div class="row g-4">
+
+                    <!-- CARD 1 -->
+                    <div class="col-md-4">
+                        <div class="ux-gift-card">
+                            <img src="./imgs/03.jpg" alt="Birthday">
+                            <h4 class="ux-gift-title">BIRTHDAY</h4>
+                            <p class="ux-gift-text">Celebrate their special day
+                                with a timeless piece that shines as bright as
+                                they do.</p>
+                            <a href="#" class="ux-gift-btn">Shop Birthday Gifts
+                                →</a>
+                        </div>
+                    </div>
+
+                    <!-- CARD 2 -->
+                    <div class="col-md-4">
+                        <div class="ux-gift-card">
+                            <img src="./imgs/04.jpg" alt="Anniversary">
+                            <h4 class="ux-gift-title">ANNIVERSARY</h4>
+                            <p class="ux-gift-text">Mark your love story with
+                                jewellery that symbolizes everlasting connection
+                                and devotion.</p>
+                            <a href="#" class="ux-gift-btn">Shop Anniversary
+                                Gifts →</a>
+                        </div>
+                    </div>
+
+                    <!-- CARD 3 -->
+                    <div class="col-md-4">
+                        <div class="ux-gift-card">
+                            <img src="./imgs/08.jpg" alt="Engagement">
+                            <h4 class="ux-gift-title">ENGAGEMENT</h4>
+                            <p class="ux-gift-text">Begin forever with a piece
+                                that captures the promise of your beautiful
+                                journey ahead.</p>
+                            <a href="#" class="ux-gift-btn">Shop Engagement
+                                Gifts →</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="ux-gift-more">
+                    <a href="#">Explore More Collection →</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="ethos-section">
+            <div class="container">
+                <div class="row align-items-center g-5">
+
+                    <!-- IMAGE -->
+                    <div class="col-lg-6">
+                        <img src="./imgs/15.jpg" alt="Our Ethos"
+                            class="ethos-img">
+                    </div>
+
+                    <!-- CONTENT -->
+                    <div class="col-lg-6">
+                        <span class="ethos-label">OUR ETHOS</span>
+
+                        <h2 class="ethos-title">
+                            Every <em>Shape.</em><br>
+                            Every <em>Sparkle.</em>
+                        </h2>
+
+                        <p class="ethos-text">
+                            Every piece we create is a blend of artistry and
+                            awareness handcrafted with precision, guided by
+                            purpose.
+                        </p>
+
+                        <p class="ethos-text">
+                            From ethically sourced materials to sustainable
+                            processes, we believe true beauty shines brightest
+                            when it’s made responsibly.
+                        </p>
+
+                        <a href="#" class="ethos-btn">
+                            Know More →
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonial-section-wrapper">
+            <div class="container">
+                <h2 class="testimonial-main-heading">
+                    Voices of Our <span class="italic-text-style">Happy
+                        Customer</span>
+                </h2>
+                <p class="testimonial-subtitle-text">
+                    Every piece we create carries a story but nothing
+                    shines brighter than the words of those who wear
+                    them.
+                </p>
+
+                <div class="row">
+                    <!-- Testimonial Card 1 -->
+                    <div
+                        class="col-lg-3 col-md-6 col-sm-6 testimonial-card-container">
+                        <div class="testimonial-card-inner">
+                            <div class="testimonial-image-wrapper">
+                                <img
+                                    src="./imgs/001.png"
+                                    alt="Golden Radiance Hoops Ring"
+                                    class="testimonial-product-image">
+                            </div>
+                            <div class="testimonial-content-area">
+                                <div class="testimonial-star-rating">
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                </div>
+                                <p
+                                    class="testimonial-quote-text">"So pretty!"</p>
+                                <p
+                                    class="testimonial-review-description">
+                                    I recently ordered the
+                                    'Golden Radiance Hoops' from
+                                    Kilangi, and I'm absolutely in love!
+                                    The craftsmanship is stunning, and
+                                    the shine is just perfect.
+                                </p>
+                                <p class="testimonial-author-name">~
+                                    Harshad Mehta</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial Card 2 -->
+                    <div
+                        class="col-lg-3 col-md-6 col-sm-6 testimonial-card-container">
+                        <div class="testimonial-card-inner">
+                            <div class="testimonial-image-wrapper">
+                                <img
+                                    src="./imgs/002.png"
+                                    alt="Golden Radiance Hoops Ring"
+                                    class="testimonial-product-image">
+                            </div>
+                            <div class="testimonial-content-area">
+                                <div class="testimonial-star-rating">
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                </div>
+                                <p
+                                    class="testimonial-quote-text">"So pretty!"</p>
+                                <p
+                                    class="testimonial-review-description">
+                                    I recently ordered the
+                                    'Golden Radiance Hoops' from
+                                    Kilangi, and I'm absolutely in love!
+                                    The craftsmanship is stunning, and
+                                    the shine is just perfect.
+                                </p>
+                                <p class="testimonial-author-name">~
+                                    Harshad Mehta</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial Card 3 -->
+                    <div
+                        class="col-lg-3 col-md-6 col-sm-6 testimonial-card-container">
+                        <div class="testimonial-card-inner">
+                            <div class="testimonial-image-wrapper">
+                                <img
+                                    src="./imgs/003.png"
+                                    alt="Golden Radiance Hoops Necklace"
+                                    class="testimonial-product-image">
+                            </div>
+                            <div class="testimonial-content-area">
+                                <div class="testimonial-star-rating">
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                </div>
+                                <p
+                                    class="testimonial-quote-text">"So pretty!"</p>
+                                <p
+                                    class="testimonial-review-description">
+                                    I recently ordered the
+                                    'Golden Radiance Hoops' from
+                                    Kilangi, and I'm absolutely in love!
+                                    The craftsmanship is stunning, and
+                                    the shine is just perfect.
+                                </p>
+                                <p class="testimonial-author-name">~
+                                    Harshad Mehta</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial Card 4 -->
+                    <div
+                        class="col-lg-3 col-md-6 col-sm-6 testimonial-card-container">
+                        <div class="testimonial-card-inner">
+                            <div class="testimonial-image-wrapper">
+                                <img
+                                    src="./imgs/004.png"
+                                    alt="Golden Radiance Hoops Earrings"
+                                    class="testimonial-product-image">
+                            </div>
+                            <div class="testimonial-content-area">
+                                <div class="testimonial-star-rating">
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                    <i
+                                        class="fas fa-star testimonial-star-icon"></i>
+                                </div>
+                                <p
+                                    class="testimonial-quote-text">"So pretty!"</p>
+                                <p
+                                    class="testimonial-review-description">
+                                    I recently ordered the
+                                    'Golden Radiance Hoops' from
+                                    Kilangi, and I'm absolutely in love!
+                                    The craftsmanship is stunning, and
+                                    the shine is just perfect.
+                                </p>
+                                <p class="testimonial-author-name">~
+                                    Harshad Mehta</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-button-wrapper">
+                    <a href="#" class="testimonial-read-more-btn">
+                        Read More Review
+                        <i
+                            class="fas fa-arrow-right testimonial-arrow-icon"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer pt-5">
+            <div class="container">
+                <div class="row">
+
+                    <!-- Logo & About -->
+                    <div class="col-md-6 mb-4">
+                        <h4 class="fw-bold">KILANGI</h4>
+                        <p class="fs-4">
+                            Kilangi Jewellery is a premium brand specializing in
+                            exquisite silver
+                            and gold jewellery.
+                        </p>
+                        <p>
+                            Known for its timeless elegance and fine
+                            craftsmanship, Kilangi offers
+                            a curated collection of traditional and contemporary
+                            designs perfect
+                            for every occasion.
+                        </p>
+                    </div>
+
+                    <!-- Our Collection -->
+                    <div class="col-md-2 mb-4">
+                        <h6 class="text-uppercase fw-bold">Our Collection</h6>
+                        <ul>
+                            <li><a href="#">Rings</a></li>
+                            <li><a href="#">Earrings</a></li>
+                            <li><a href="#">Pendants</a></li>
+                            <li><a href="#">Bracelets</a></li>
+                            <li><a href="#">Necklaces</a></li>
+                            <li><a href="#">Bangles</a></li>
+                            <li><a href="#">Accessories</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="col-md-2 mb-4">
+                        <h6 class="text-uppercase fw-bold">Quick Links</h6>
+                        <ul>
+                            <li><a href="#">All Jewellery</a></li>
+                            <li><a href="#">Gold</a></li>
+                            <li><a href="#">Silver</a></li>
+                            <li><a href="#">Gifting</a></li>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Policies -->
+                    <div class="col-md-2 mb-4">
+                        <h6 class="text-uppercase fw-bold">Policies</h6>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Refund Policy</a></li>
+                            <li><a href="#">Shipping Policy</a></li>
+                            <li><a href="#">Terms & Condition</a></li>
+                            <li><a href="#">FAQ’s Policy</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="footer-bottom text-center py-3 mt-4 fw-bold">
+                © 2025 / Kilangi
+            </div>
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+            crossorigin="anonymous"></script>
+    </body>
+</html>
